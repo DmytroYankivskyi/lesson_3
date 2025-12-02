@@ -14,3 +14,4 @@ print(first_student.height)
 print(second_student.height)
 
 print(Student.i)
+print("__")
